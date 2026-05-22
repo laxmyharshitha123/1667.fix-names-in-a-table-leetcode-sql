@@ -1,0 +1,1 @@
+# 1667.fix-names-in-a-table-leetcode-sql
